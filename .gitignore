@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 logs/*.log
+!logs/market_order.log
+!logs/limit_order.log
